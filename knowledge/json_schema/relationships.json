@@ -1,0 +1,1157 @@
+[
+  {
+    "from_collection": "cash",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/cash_schema.md"
+  },
+  {
+    "from_collection": "checkHistory",
+    "from_field": "assignedTo",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/check_history_schema.md"
+  },
+  {
+    "from_collection": "checkHistory",
+    "from_field": "assignedToName",
+    "to_collection": "partner",
+    "to_field": "fullName",
+    "source_file": "collections/check_history_schema.md"
+  },
+  {
+    "from_collection": "checkHistory",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/check_history_schema.md"
+  },
+  {
+    "from_collection": "checkHistory",
+    "from_field": "username",
+    "to_collection": "userGroup",
+    "to_field": "users.userName",
+    "source_file": "collections/check_history_schema.md"
+  },
+  {
+    "from_collection": "getBank",
+    "from_field": "bankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/get_bank_schema.md"
+  },
+  {
+    "from_collection": "getBank",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/get_bank_schema.md"
+  },
+  {
+    "from_collection": "getBank",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/get_bank_schema.md"
+  },
+  {
+    "from_collection": "getBank",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/get_bank_schema.md"
+  },
+  {
+    "from_collection": "getCash",
+    "from_field": "bankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/get_cash_schema.md"
+  },
+  {
+    "from_collection": "getCash",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/get_cash_schema.md"
+  },
+  {
+    "from_collection": "getCash",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/get_cash_schema.md"
+  },
+  {
+    "from_collection": "getCash",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/get_cash_schema.md"
+  },
+  {
+    "from_collection": "getCheck",
+    "from_field": "assignedToPartnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/get_check_schema.md"
+  },
+  {
+    "from_collection": "getCheck",
+    "from_field": "bankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/get_check_schema.md"
+  },
+  {
+    "from_collection": "getCheck",
+    "from_field": "clearedToBankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/get_check_schema.md"
+  },
+  {
+    "from_collection": "getCheck",
+    "from_field": "clearedToPosID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/get_check_schema.md"
+  },
+  {
+    "from_collection": "getCheck",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/get_check_schema.md"
+  },
+  {
+    "from_collection": "getCheck",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/get_check_schema.md"
+  },
+  {
+    "from_collection": "good",
+    "from_field": "1009",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/good_schema.md"
+  },
+  {
+    "from_collection": "good",
+    "from_field": "groupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/good_schema.md"
+  },
+  {
+    "from_collection": "goodCostRebuildJob",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/good_cost_rebuild_job_schema.md"
+  },
+  {
+    "from_collection": "goodGroup",
+    "from_field": "pgID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/good_group_schema.md"
+  },
+  {
+    "from_collection": "goodPriceHistory",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/good_price_history_schema.md"
+  },
+  {
+    "from_collection": "goodsPrintListDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/goods_print_list_detail_schema.md"
+  },
+  {
+    "from_collection": "goodsPrintListDetail",
+    "from_field": "headerID",
+    "to_collection": "goodsPrintListHeader",
+    "to_field": "_id",
+    "source_file": "collections/goods_print_list_detail_schema.md"
+  },
+  {
+    "from_collection": "goodsPrintListHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/goods_print_list_header_schema.md"
+  },
+  {
+    "from_collection": "kioskGoods",
+    "from_field": "goodIDs",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/kiosk_goods_schema.md"
+  },
+  {
+    "from_collection": "kioskInactiveGoods",
+    "from_field": "goodIDs",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/kiosk_inactive_goods_schema.md"
+  },
+  {
+    "from_collection": "lsgOnlineInvoices",
+    "from_field": "plu",
+    "to_collection": "lsgScaleGoods",
+    "to_field": "pluNo",
+    "source_file": "collections/lsg_online_invoices_schema.md"
+  },
+  {
+    "from_collection": "lsgOnlineInvoices",
+    "from_field": "scaleID",
+    "to_collection": "lsgScaleInfo",
+    "to_field": "scaleID",
+    "source_file": "collections/lsg_online_invoices_schema.md"
+  },
+  {
+    "from_collection": "lsgScaleGoods",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/lsg_scale_goods_schema.md"
+  },
+  {
+    "from_collection": "lsgScaleGoods",
+    "from_field": "pluNo",
+    "to_collection": "lsgOnlineInvoices",
+    "to_field": "plu",
+    "source_file": "collections/lsg_scale_goods_schema.md"
+  },
+  {
+    "from_collection": "lsgScaleGoods",
+    "from_field": "scaleID",
+    "to_collection": "lsgScaleInfo",
+    "to_field": "scaleID",
+    "source_file": "collections/lsg_scale_goods_schema.md"
+  },
+  {
+    "from_collection": "lsgScaleInfo",
+    "from_field": "scaleID",
+    "to_collection": "lsgScaleGoods",
+    "to_field": "scaleID",
+    "source_file": "collections/lsg_scale_info_schema.md"
+  },
+  {
+    "from_collection": "partner",
+    "from_field": "groupIDs",
+    "to_collection": "customerGroup",
+    "to_field": "_id",
+    "source_file": "collections/partner_schema.md"
+  },
+  {
+    "from_collection": "payBank",
+    "from_field": "bankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/pay_bank_schema.md"
+  },
+  {
+    "from_collection": "payBank",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/pay_bank_schema.md"
+  },
+  {
+    "from_collection": "payBank",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/pay_bank_schema.md"
+  },
+  {
+    "from_collection": "payBank",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/pay_bank_schema.md"
+  },
+  {
+    "from_collection": "payCash",
+    "from_field": "bankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/pay_cash_schema.md"
+  },
+  {
+    "from_collection": "payCash",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/pay_cash_schema.md"
+  },
+  {
+    "from_collection": "payCash",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/pay_cash_schema.md"
+  },
+  {
+    "from_collection": "payCash",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/pay_cash_schema.md"
+  },
+  {
+    "from_collection": "payCheck",
+    "from_field": "assignedToPartnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/pay_check_schema.md"
+  },
+  {
+    "from_collection": "payCheck",
+    "from_field": "bankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/pay_check_schema.md"
+  },
+  {
+    "from_collection": "payCheck",
+    "from_field": "clearedToBankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/pay_check_schema.md"
+  },
+  {
+    "from_collection": "payCheck",
+    "from_field": "clearedToPosID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/pay_check_schema.md"
+  },
+  {
+    "from_collection": "payCheck",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/pay_check_schema.md"
+  },
+  {
+    "from_collection": "payCheck",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/pay_check_schema.md"
+  },
+  {
+    "from_collection": "posHandover",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/pos_handover_schema.md"
+  },
+  {
+    "from_collection": "posHandover",
+    "from_field": "receivingUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/pos_handover_schema.md"
+  },
+  {
+    "from_collection": "posHandover",
+    "from_field": "transferMoneyToBankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/pos_handover_schema.md"
+  },
+  {
+    "from_collection": "posHandover",
+    "from_field": "transferMoneyToPosID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/pos_handover_schema.md"
+  },
+  {
+    "from_collection": "purchaseDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "purchaseDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "purchaseDetail",
+    "from_field": "headerID",
+    "to_collection": "purchaseHeader",
+    "to_field": "_id",
+    "source_file": "collections/purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "purchaseHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/purchase_header_schema.md"
+  },
+  {
+    "from_collection": "purchaseHeader",
+    "from_field": "supplierID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/purchase_header_schema.md"
+  },
+  {
+    "from_collection": "purchaseHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/purchase_header_schema.md"
+  },
+  {
+    "from_collection": "purchaseHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/purchase_header_schema.md"
+  },
+  {
+    "from_collection": "quickGoodsSelection",
+    "from_field": "goodIDs",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/quick_goods_selection_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/return_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/return_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseDetail",
+    "from_field": "headerID",
+    "to_collection": "returnPurchaseHeader",
+    "to_field": "_id",
+    "source_file": "collections/return_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseHeader",
+    "from_field": "supplierID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "returnPurchaseHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "returnSaleDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "returnSaleDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "returnSaleDetail",
+    "from_field": "headerID",
+    "to_collection": "returnSaleHeader",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "returnSaleDetail",
+    "from_field": "returnedProfit",
+    "to_collection": "saleDetail",
+    "to_field": "profit",
+    "source_file": "collections/return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "returnSaleHeader",
+    "from_field": "customerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "returnSaleHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "returnSaleHeader",
+    "from_field": "payByBankId",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "returnSaleHeader",
+    "from_field": "posId",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "returnSaleHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "returnSaleHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/sale_detail_schema.md"
+  },
+  {
+    "from_collection": "saleDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/sale_detail_schema.md"
+  },
+  {
+    "from_collection": "saleDetail",
+    "from_field": "headerID",
+    "to_collection": "saleHeader",
+    "to_field": "_id",
+    "source_file": "collections/sale_detail_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "customerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "getByBankId1",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "getByBankId2",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "kioskHallId",
+    "to_collection": "kioskSettings",
+    "to_field": "kioskHalls.id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "posId",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "saleHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/sale_header_schema.md"
+  },
+  {
+    "from_collection": "selectionListDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/selection_list_detail_schema.md"
+  },
+  {
+    "from_collection": "selectionListDetail",
+    "from_field": "headerID",
+    "to_collection": "selectionListHeader",
+    "to_field": "_id",
+    "source_file": "collections/selection_list_detail_schema.md"
+  },
+  {
+    "from_collection": "selectionListHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/selection_list_header_schema.md"
+  },
+  {
+    "from_collection": "stockInTransferDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/stock_in_transfer_detail_schema.md"
+  },
+  {
+    "from_collection": "stockInTransferHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_in_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockInTransferHeader",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/stock_in_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockInTransferHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_in_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockInTransferHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/stock_in_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockOutTransferDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/stock_out_transfer_detail_schema.md"
+  },
+  {
+    "from_collection": "stockOutTransferHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_out_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockOutTransferHeader",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/stock_out_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockOutTransferHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_out_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockOutTransferHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/stock_out_transfer_header_schema.md"
+  },
+  {
+    "from_collection": "stockTakingDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/stock_taking_detail_schema.md"
+  },
+  {
+    "from_collection": "stockTakingDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/stock_taking_detail_schema.md"
+  },
+  {
+    "from_collection": "stockTakingDetail",
+    "from_field": "headerID",
+    "to_collection": "stockTakingHeader",
+    "to_field": "_id",
+    "source_file": "collections/stock_taking_detail_schema.md"
+  },
+  {
+    "from_collection": "stockTakingDetail",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/stock_taking_detail_schema.md"
+  },
+  {
+    "from_collection": "stockTakingDetail",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_taking_detail_schema.md"
+  },
+  {
+    "from_collection": "stockTakingHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_taking_header_schema.md"
+  },
+  {
+    "from_collection": "stockTakingHeader",
+    "from_field": "openUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/stock_taking_header_schema.md"
+  },
+  {
+    "from_collection": "stockTakingHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/stock_taking_header_schema.md"
+  },
+  {
+    "from_collection": "subsidiaryLedgerBank",
+    "from_field": "subjectID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/subsidiary_ledger_bank_schema.md"
+  },
+  {
+    "from_collection": "subsidiaryLedgerCash",
+    "from_field": "subjectID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/subsidiary_ledger_cash_schema.md"
+  },
+  {
+    "from_collection": "subsidiaryLedgerPartner",
+    "from_field": "subjectID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/subsidiary_ledger_partner_schema.md"
+  },
+  {
+    "from_collection": "subsidiaryLedgerPartnerCredit",
+    "from_field": "subjectID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/subsidiary_ledger_partner_credit_schema.md"
+  },
+  {
+    "from_collection": "transferMoney",
+    "from_field": "fromBankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/transfer_money_schema.md"
+  },
+  {
+    "from_collection": "transferMoney",
+    "from_field": "fromPosID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/transfer_money_schema.md"
+  },
+  {
+    "from_collection": "transferMoney",
+    "from_field": "toBankID",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/transfer_money_schema.md"
+  },
+  {
+    "from_collection": "transferMoney",
+    "from_field": "toPosID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/transfer_money_schema.md"
+  },
+  {
+    "from_collection": "transferMoney",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/transfer_money_schema.md"
+  },
+  {
+    "from_collection": "userLoginLog",
+    "from_field": "posID",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/user_login_log_schema.md"
+  },
+  {
+    "from_collection": "userLoginLog",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/user_login_log_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/voided_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/voided_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseDetail",
+    "from_field": "headerID",
+    "to_collection": "voidedPurchaseHeader",
+    "to_field": "_id",
+    "source_file": "collections/voided_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseHeader",
+    "from_field": "supplierID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/voided_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseHeader",
+    "from_field": "voidedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedPurchaseHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/voided_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseDetail",
+    "from_field": "headerID",
+    "to_collection": "voidedReturnPurchaseHeader",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_purchase_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseHeader",
+    "from_field": "supplierID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseHeader",
+    "from_field": "voidedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnPurchaseHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_purchase_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleDetail",
+    "from_field": "headerID",
+    "to_collection": "voidedReturnSaleHeader",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleDetail",
+    "from_field": "returnedProfit",
+    "to_collection": "saleDetail",
+    "to_field": "profit",
+    "source_file": "collections/voided_return_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "customerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "payByBankId",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "posId",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "voidedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedReturnSaleHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/voided_return_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleDetail",
+    "from_field": "goodGroupID",
+    "to_collection": "goodGroup",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleDetail",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleDetail",
+    "from_field": "headerID",
+    "to_collection": "voidedSaleHeader",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_detail_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "customerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "finalizedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "getByBankId1",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "getByBankId2",
+    "to_collection": "bank",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "kioskHallId",
+    "to_collection": "kioskSettings",
+    "to_field": "kioskHalls.id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "posId",
+    "to_collection": "cash",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "totalProfit",
+    "to_collection": "saleDetail",
+    "to_field": "profit",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "voidedUserID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "voidedSaleHeader",
+    "from_field": "warehouseID",
+    "to_collection": "warehouse",
+    "to_field": "_id",
+    "source_file": "collections/voided_sale_header_schema.md"
+  },
+  {
+    "from_collection": "ware_docs_<warehouseId>",
+    "from_field": "goodID",
+    "to_collection": "good",
+    "to_field": "_id",
+    "source_file": "dynamic_collections/ware_docs_dynamic_schema.md"
+  },
+  {
+    "from_collection": "ware_docs_<warehouseId>",
+    "from_field": "partnerID",
+    "to_collection": "partner",
+    "to_field": "_id",
+    "source_file": "dynamic_collections/ware_docs_dynamic_schema.md"
+  },
+  {
+    "from_collection": "ware_docs_<warehouseId>",
+    "from_field": "userID",
+    "to_collection": "userGroup",
+    "to_field": "users.id",
+    "source_file": "dynamic_collections/ware_docs_dynamic_schema.md"
+  }
+]
